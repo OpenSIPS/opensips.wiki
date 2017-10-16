@@ -1,7 +1,7 @@
 Welcome to the opensips wiki!
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-# Development
+## Development
 
-# Contributing
+## Contributing
