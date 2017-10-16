@@ -11,3 +11,4 @@ Short guide on what you should include in an OpenSIPS bug report on GitHub
   * `bt full`
 * relevant OpenSIPS logs. The higher logging level, the better (ideally `log_level = 4`, which is the DEBUG level)
 * your specific way of using the OpenSIPS scripting language, or relevant parts of it. A good portion of bugs come from unorthodox script codes. If privacy is a concern, you may email these details to bogdan@opensips.org, razvan@opensips.org or liviu@opensips.org.
+* a way of replicating the issue (if possible)
