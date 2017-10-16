@@ -1,4 +1,4 @@
-Short guide to what you should provide inside OpenSIPS bug reports on GitHub
+Short guide on what you should include in an OpenSIPS bug report on GitHub
 
 ### Minimally required troubleshooting info
 
