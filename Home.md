@@ -1,7 +1,5 @@
-Welcome to the opensips wiki!
+This wiki contains pages about different OpenSIPS related topics
 
-## Frequently Asked Questions
+## Work Groups
 
-## Development
-
-## Contributing
+* [IMS](../IMS-OpenSIPS-Working-Group) -  draft, design and implement the IMS support in OpenSIPS
