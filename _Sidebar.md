@@ -1,3 +1,3 @@
 # Work Groups
 
-* [IMS](../IMS-OpenSIPS-Working-Group)
+* [IMS](IMS-OpenSIPS-Working-Group)
