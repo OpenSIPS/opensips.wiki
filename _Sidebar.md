@@ -1,1 +1,3 @@
-sidebar
+# Work Groups
+
+* [IMS](../IMS-OpenSIPS-Working-Group)
