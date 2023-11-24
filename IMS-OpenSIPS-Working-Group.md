@@ -2,6 +2,6 @@ The **IMS OpenSIPS Working Group** gathers people with interests in IMS and its 
 
 The wiki here holds different documentation necessary for the group discussions, but the actual discussions are hold via the group's [Mailing list](http://lists.opensips.org/cgi-bin/mailman/listinfo/wg-ims).
 
-[[Roadmap|IMS-Working-Group-Roadmap]]
+* [[Roadmap|IMS-Working-Group-Roadmap]]
 
-[[Technical Requirements|ims-wg-requirements]]
+* [[Technical Requirements|ims-wg-requirements]]
