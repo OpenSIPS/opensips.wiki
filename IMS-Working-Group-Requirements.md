@@ -1,4 +1,4 @@
-# [[IMS OpenSIPS Working Group|IMS-OpenSIPS-Working-Group]] - Technical Requirements
+[[<< Back to IMS OWG homepage|IMS-OpenSIPS-Working-Group]]
 
 This is starting list. The final (to implement) list of technical requirements is a product of the _IMS OWG_ (please refer to the group [[Roadmap|ims-wg-roadmap]]). With the progress of the the group activities, the list may change. We will try to updates as realtime as possible here.
 
