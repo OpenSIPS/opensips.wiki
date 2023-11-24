@@ -4,4 +4,4 @@ The wiki here holds different documentation necessary for the group discussions,
 
 * [[Roadmap|IMS-Working-Group-Roadmap]]
 
-* [[Technical Requirements|ims-wg-requirements]]
+* [[Technical Requirements|IMS-Working-Group-Requirements]]
