@@ -4,13 +4,16 @@ This is starting list. The final (to implement) list of technical requirements i
 
 ***
 ### CSCF
-* DIAMETER support - ability to read raw binary data from DIAMETER AVPs
-* DIAMETER support - ability to write raw binary data into DIAMETER AVPs
-* DIAMETER support - generic server side (related to the AKA arrays?)
+* DIAMETER support - ability to manipulate raw binary data from DIAMETER AVPs
+  * read and write binary data, such as ipnet values in a Diameter AVP
+* DIAMETER support - generic server side
+  * For getting updates regarding changes in the system, we might need to implement some Diameter apps (i.e. the ones updating the AKA arrays)
 * Digest AKA v1,2 support
+  * Develop AKA v1 and v2 authentication scheme
 * IPSec support in P-CSCF
 * Presence enhancements - adding "reg" event 
 * HTTP 2.0 support (as future alternative for DIAMETER?)
+  * we may need to develop some HTTP endpoints to handle system updates, similarly to the Diameter generic server side apps
 
 ***
 ### AS
