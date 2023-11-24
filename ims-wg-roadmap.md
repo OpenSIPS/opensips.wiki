@@ -18,4 +18,6 @@ The current roadmap is available below. This is a starting point, milestones may
 
 6. **Packing and Documenting** - the code is not everything, so the  _IMS OWG_ had to wrap up the developed code into an usable IMS support. This means producing documentation on the IMS approach and support in IMS, together with packing ready to be used IMS components with OpenSIPS.
 
+
+***
 [[<< Back to IMS OWG homepage|IMS-OpenSIPS-Working-Group]]
