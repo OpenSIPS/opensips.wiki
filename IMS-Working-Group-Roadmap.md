@@ -8,7 +8,7 @@ The current roadmap is available below. This is a starting point, milestones may
 
 1. **Kickoff** - the OpenSIPS core team is to provide a starting point (seed) for the discussions, in terms of roadmap, areas to cover (as IMS solution) and technical requirements. 
 
-2. **Define the scope** - the first goal of the _IMS OWG_ is to define the scope of the IMS support in OpenSIPS. IMS is a fast concept, with SIP and non-SIP components, and we want to understand and agree on which components of IMS may be subject of work from the OpenSIPS perspective. For example, we do consider the CSCF as a must here, but we may explore the HSS, AS, MGW or other components.
+2. **Define the scope** - the first goal of the _IMS OWG_ is to define the scope of the IMS support in OpenSIPS. IMS is a vast concept, with SIP and non-SIP components, and we want to understand and agree on which components of IMS may be subject of work from the OpenSIPS perspective. For example, we do consider the CSCF as a must here, but we may explore the HSS, AS, MGW or other components.
 
 3. **Technical Requirements** - once the scope is in place, the next task of the _IMS OWG_ is to explore the technical details and implications of each IMS component to be addressed. Here we are heavily relying on the input (as expertise) from people already involved in the IMS world.
 
