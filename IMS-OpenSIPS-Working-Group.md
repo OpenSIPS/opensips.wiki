@@ -4,6 +4,6 @@ The wiki here holds different documentation necessary for the group discussions,
 
 * [[M1 - Roadmap|IMS-Working-Group-Roadmap]]
 
-* [[M2 - Roadmap|IMS-Working-Group-Scope]]
+* [[M2 - Scope of work|IMS-Working-Group-Scope]]
 
 * [[M3 - Technical Requirements|IMS-Working-Group-Requirements]]
