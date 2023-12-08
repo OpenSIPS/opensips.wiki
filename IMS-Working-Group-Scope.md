@@ -8,7 +8,7 @@ The result is summarized here:
 * **CSCF** with all its elements is to be covered (P-CSCF, I-CSCF, S-CSCF) ; we need here to identify the requirements both from SIP perspective and from interaction (with other components) perspective
 * **AS** - it will be very useful to implement such a component, maybe with a relative basic functionality, to serve as a starting point for future extensions; nevertheless, currently we do estimate that the AS related work is mainly scripting and interfacing - no dedicated OpenSIPS features need to be developed here.
 * HSS, OCS, MGCF / MGW , PCRF are not part of the scope, still we need to pay some attention from the interfacing perspective.
-* the scope should not cover only developing the OpenSIPS code (needed to support an IMS implementation), but also script samples (even if basic ones)
+* the scope should not cover only developing the OpenSIPS code (needed to support an IMS implementation), but also **script samples** (even if basic ones)
 
 ***
 Notes:
