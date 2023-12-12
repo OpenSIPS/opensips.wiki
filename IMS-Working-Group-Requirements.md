@@ -14,6 +14,8 @@ This is starting list. The final (to implement) list of technical requirements i
 ### S-CSCF
 * Digest AKA v1,2 support
   * Develop AKA v1 and v2 authentication scheme
+
+### Presence server
 * Presence enhancements - adding "reg" event 
 
 ### P-CSCF
