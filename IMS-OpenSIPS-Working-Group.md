@@ -7,3 +7,5 @@ The wiki here holds different documentation necessary for the group discussions,
 * [[M2 - Scope of work|IMS-Working-Group-Scope]]
 
 * [[M3 - Technical Requirements|IMS-Working-Group-Requirements]]
+
+The efforts of this group have culminated in the **[[OpenSIPS IMS|https://github.com/OpenSIPS/opensips-ims-ce]]** [[Community Edition|https://ce.opensips.org/opensips-ims/]] project, which delivers a comprehensive and fully operational IP Multimedia Subsystem (IMS) solution, which provides a fully working IMS solution designed to run in the [[Docker Open5GS|https://github.com/herlesupreeth/docker_open5gs]] core network.
